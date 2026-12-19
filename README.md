@@ -14,11 +14,15 @@ If you already have PySide6 installed, you can instead open a terminal
 in this folder and run:
     python storage_inventory.py
 
+<img width="1114" height="717" alt="storage1" src="https://github.com/user-attachments/assets/fcd89631-0774-444a-8f72-c03ae4057aff" />
+
 The app creates drives.csv beside the script. Open it with the Open CSV
 button, or any spreadsheet app. Preserve the headers, ID columns, and
 byte-count fields. Close Excel before rescanning or saving modifications.
 Back up drives.csv when moving the app or reinstalling Windows.
 No data leaves your PC during scanning.
+
+<img width="264" height="242" alt="storage2" src="https://github.com/user-attachments/assets/9d1b8974-0341-4faa-8325-b9069f8e0a57" />
 
 WHAT THE NUMBERS MEAN
 - Physical capacity: raw capacity of every registered physical disk.
@@ -62,7 +66,3 @@ Runs standard-library automated tests without PySide6 or Windows.
     python storage_inventory.py --demo
 Opens a sample-data interface and writes to demo_drives.csv instead of
 your real inventory. Requires PySide6.
-
-The inventory logic was tested in a Linux development environment.
-Live Windows storage queries and the desktop GUI require verification on
-a Windows machine; no live access to your drives was performed.
